@@ -1,0 +1,18 @@
+sample,title,source,group,patient,paired
+GSM11810,N035 Normal Human Kidney U133B,Trizol isolation of total RNA from normal tissue adjacent to Renal Cell Carcinoma,Normal,035,True
+GSM11815,C035 Renal Clear Cell Carcinoma U133B,Trizol isolation of total RNA from Renal Clear Cell Carcinoma tissue,Tumor,035,True
+GSM11827,N023 Normal Human Kidney U133B,Trizol isolation of total RNA from normal tissue adjacent to Renal Cell Carcinoma,Normal,023,True
+GSM11832,C023 Renal Clear Cell Carcinoma U133B,Trizol isolation of total RNA from Renal Clear Cell Carcinoma tissue,Tumor,023,True
+GSM12069,C001 Renal Clear Cell Carcinoma U133B,Trizol isolation of total RNA from Renal Clear Cell Carcinoma tissue,Tumor,001,True
+GSM12078,N001 Normal Human Kidney U133B,Trizol isolation of total RNA from normal tissue adjacent to Renal Cell Carcinoma,Normal,001,True
+GSM12083,C005 Renal Clear Cell Carcinoma U133B,Trizol isolation of total RNA from Renal Clear Cell Carcinoma tissue,Tumor,005,True
+GSM12099,N005 Normal Human Kidney U133B,Trizol isolation of total RNA from normal tissue adjacent to Renal Cell Carcinoma,Normal,005,True
+GSM12101,C011 Renal Clear Cell Carcinoma U133B,Trizol isolation of total RNA from Renal Clear Cell Carcinoma tissue,Tumor,011,False
+GSM12106,C032 Renal Clear Cell Carcinoma U133B,Trizol isolation of total RNA from Renal Clear Cell Carcinoma tissue,Tumor,032,False
+GSM12269,N1 Normal Human Kidney U133B,Trizol isolation of total RNA from normal tissue adjacent to Renal Cell Carcinoma,Normal,1,False
+GSM12274,C2 Renal Clear Cell Carcinoma U133B,Trizol isolation of total RNA from Renal Clear Cell Carcinoma tissue,Tumor,2,True
+GSM12287,N2 Renal Clear Cell Carcinoma U133B,Trizol isolation of total RNA from normal tissue adjacent to Renal Cell Carcinoma,Normal,2,True
+GSM12299,C3 Renal Clear Cell Carcinoma U133B,Trizol isolation of total RNA from Renal Clear Cell Carcinoma tissue,Tumor,3,True
+GSM12301,N3 Renal Clear Cell Carcinoma U133B,Trizol isolation of total RNA from normal tissue adjacent to Renal Cell Carcinoma,Normal,3,True
+GSM12412,C4 Renal Clear Cell Carcinoma U133B,Trizol isolation of total RNA from Renal Clear Cell Carcinoma tissue,Tumor,4,True
+GSM12448,N4 Renal Clear Cell Carcinoma U133B,Trizol isolation of total RNA from normal tissue adjacent to Renal Cell Carcinoma,Normal,4,True
