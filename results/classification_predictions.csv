@@ -1,0 +1,18 @@
+sample,title,group,patient,tumor_probability,predicted
+GSM11810,N035 Normal Human Kidney U133B,Normal,035,0.368,Normal
+GSM11815,C035 Renal Clear Cell Carcinoma U133B,Tumor,035,0.99,Tumor
+GSM11827,N023 Normal Human Kidney U133B,Normal,023,0.004,Normal
+GSM11832,C023 Renal Clear Cell Carcinoma U133B,Tumor,023,0.995,Tumor
+GSM12069,C001 Renal Clear Cell Carcinoma U133B,Tumor,001,0.997,Tumor
+GSM12078,N001 Normal Human Kidney U133B,Normal,001,0.006,Normal
+GSM12083,C005 Renal Clear Cell Carcinoma U133B,Tumor,005,0.975,Tumor
+GSM12099,N005 Normal Human Kidney U133B,Normal,005,0.011,Normal
+GSM12101,C011 Renal Clear Cell Carcinoma U133B,Tumor,011,0.984,Tumor
+GSM12106,C032 Renal Clear Cell Carcinoma U133B,Tumor,032,0.999,Tumor
+GSM12269,N1 Normal Human Kidney U133B,Normal,1,0.006,Normal
+GSM12274,C2 Renal Clear Cell Carcinoma U133B,Tumor,2,0.874,Tumor
+GSM12287,N2 Renal Clear Cell Carcinoma U133B,Normal,2,0.002,Normal
+GSM12299,C3 Renal Clear Cell Carcinoma U133B,Tumor,3,0.99,Tumor
+GSM12301,N3 Renal Clear Cell Carcinoma U133B,Normal,3,0.008,Normal
+GSM12412,C4 Renal Clear Cell Carcinoma U133B,Tumor,4,0.991,Tumor
+GSM12448,N4 Renal Clear Cell Carcinoma U133B,Normal,4,0.014,Normal
